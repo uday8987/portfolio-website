@@ -1,0 +1,31 @@
+.mid-section {
+    height: 750px;
+   
+}
+
+.first {
+    height: 94%;
+   
+    overflow: auto;
+ }
+
+ .first::-webkit-scrollbar{
+    display: none;
+ }
+
+ .alert-primary, .alert-secondary,.alert-danger{
+    width: 70%;
+    clear: both;
+    text-align: left;
+ }
+ .alert-secondary{
+    float: right;
+    text-align: right;
+ }
+ .alert-danger{
+    margin:auto;
+    margin-bottom: 20px;
+    text-align: center;
+ }
+
+ 
